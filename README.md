@@ -93,7 +93,8 @@ The Power BI dashboard provides a visual overview of customer shopping behavior.
 
 **Dashboard Preview:**
 
-<img width="1297" height="707" alt="image" src="https://github.com/user-attachments/assets/ff9139b0-7325-48c2-b8d2-c3b243510cdb" />
+<img width="1291" height="720" alt="Screenshot 2026-12-04 202716" src="https://github.com/user-attachments/assets/9d6230ea-b575-4f0b-89cb-afe424d92579" />
+
 
 
 ## 6. Results & Key Insights
